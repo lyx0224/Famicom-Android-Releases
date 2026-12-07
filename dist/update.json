@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "0.19.0",
-  "size": 3171400,
-  "sha256": "b5659aef55502ae6a1b80ee44931dcb1670be836b1c646bcd3dd2d6981107be8",
-  "apkUrl": "https://github.com/lyx0224/Famicom-Android-Releases/releases/download/v0.19.0/Famicom-Android.apk",
+  "versionCode": 25,
+  "versionName": "0.19.1",
+  "size": 3187784,
+  "sha256": "da6b25e196ac4b3cc786ab8a3573c592f46e1ec1ddf37efa5a11c75d14aec85f",
+  "apkUrl": "https://github.com/lyx0224/Famicom-Android-Releases/releases/download/v0.19.1/Famicom-Android.apk",
   "notes": "可在「设置 → 检查更新」下载安装新版。升级前会保存在本机的游戏合集，原有存档、收藏和按键设置继续可用。"
 }
