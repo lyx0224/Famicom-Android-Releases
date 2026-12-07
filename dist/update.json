@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "0.19.1",
-  "size": 3187784,
-  "sha256": "da6b25e196ac4b3cc786ab8a3573c592f46e1ec1ddf37efa5a11c75d14aec85f",
-  "apkUrl": "https://github.com/lyx0224/Famicom-Android-Releases/releases/download/v0.19.1/Famicom-Android.apk",
-  "notes": "可在「设置 → 检查更新」下载安装新版。升级前会保存在本机的游戏合集，原有存档、收藏和按键设置继续可用。"
+  "versionCode": 26,
+  "versionName": "0.19.2",
+  "size": 3188048,
+  "sha256": "4740f3165e940abbe457eb0c79b34c6854349d7785fec2548397933721148d30",
+  "apkUrl": "https://github.com/lyx0224/Famicom-Android-Releases/releases/download/v0.19.2/Famicom-Android.apk",
+  "notes": "修复《双截龙3》第二关 Boss 在开场对白时提前攻击、对白结束后无法交战的问题。已卡在这里的存档可直接继续，普通命数和无限命均生效。"
 }
